@@ -18,8 +18,8 @@ OUTPUT_DIR = "output_interactive"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 # ADJUST THESE 2 LINES TO YOUR MACHINE
-VIDEO_INPUT = r"D:\Projects\PythonProject\video_test.mp4"
-YOLO_MODEL  = r"D:\Projects\PythonProject\yolov10n.pt"
+VIDEO_INPUT = r"D:\Projects\Counting vehicles\video_test2.mp4"
+YOLO_MODEL  = r"D:\Projects\Counting vehicles\yolov10n.pt"
 # --------------------------------------
 
 CONFIDENCE = 0.3
